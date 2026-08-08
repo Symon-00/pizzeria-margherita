@@ -1,0 +1,45 @@
+# ===================================
+# Configurazione deploy Netlify
+# ===================================
+
+[build]
+  publish = "."
+  command = ""
+
+# Headers di sicurezza e caching
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Cache per asset statici
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Redirect utile per tracking UTM (opzionale)
+[[redirects]]
+  from = "/ordina"
+  to = "https://wa.me/393511565831?text=Ciao,%20vorrei%20ordinare%20una%20pizza."
+  status = 301
+  force = true
+
+# Pagina 404 custom
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 404

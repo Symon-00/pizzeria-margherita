@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Pizzeria Margherita - Taranto. La vera pizza artigianale con impasto a lievitazione 48h, ingredienti selezionati e gestione tutta al femminile. Ordina asporto e domicilio." />
+<meta name="keywords" content="pizzeria Taranto, pizza artigianale, pizzeria Margherita Taranto, asporto pizza Taranto, pizzeria donne, impasto alta digeribilità" />
+<title>Pizzeria Margherita | Pizza Artigianale a Taranto - Asporto e Domicilio</title>
+
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
+
+<!-- Tailwind Custom Config -->
+<script src="./js/tailwind.config.js"></script>
+
+<!-- Custom Styles -->
+<link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body class="antialiased">
+
+<!-- HEADER & NAV -->
+<header class="fixed top-0 w-full z-40 bg-cream-50/95 backdrop-blur-md shadow-sm border-b border-cream-200">
+  <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 md:h-20">
+    <a href="#top" class="flex items-center gap-2 group">
+      <div class="w-10 h-10 rounded-full bg-tomato-500 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition">
+        <i class="fa-solid fa-pizza-slice text-lg"></i>
+      </div>
+      <div class="leading-tight">
+        <div class="font-display font-extrabold text-wood-700 text-lg">Pizzeria Margherita</div>
+        <div class="text-[10px] uppercase tracking-widest text-tomato-500 font-semibold">Taranto · Artigianale</div>
+      </div>
+    </a>
+
+    <div class="hidden md:flex items-center gap-8 font-medium text-sm text-wood-700">
+      <a href="#chi-siamo" class="hover:text-tomato-500 transition">Chi Siamo</a>
+      <a href="#menu" class="hover:text-tomato-500 transition">Menù</a>
+      <a href="#asporto" class="hover:text-tomato-500 transition">Asporto</a>
+      <a href="#contatti" class="hover:text-tomato-500 transition">Contatti</a>
+    </div>
+
+    <div class="flex items-center gap-2">
+      <a href="https://wa.me/393511565831?text=Ciao,%20vorrei%20ordinare%20una%20pizza%20da%20Pizzeria%20Margherita" target="_blank" rel="noopener" class="cta-whatsapp text-white font-semibold py-2.5 px-4 md:px-5 rounded-full shadow-md text-xs md:text-sm flex items-center gap-2">
+        <i class="fa-brands fa-whatsapp text-base md:text-lg"></i>
+        <span class="hidden sm:inline">Ordina su WhatsApp</span>
+        <span class="sm:hidden">Ordina</span>
+      </a>
+    </div>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="top" class="hero-bg min-h-[92vh] md:min-h-[95vh] flex items-center justify-center relative overflow-hidden pt-20">
+  <div class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
+  <div class="relative z-10 max-w-5xl mx-auto px-6 py-20 text-center text-white">
+    <div class="inline-flex items-center gap-2 bg-tomato-500/90 text-white text-xs md:text-sm font-semibold px-4 py-1.5 rounded-full mb-6 shadow-lg">
+      <i class="fa-solid fa-heart text-cream-50"></i>
+      <span>Women-owned business · Taranto</span>
+    </div>
+
+    <h1 class="font-display font-extrabold text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.05] mb-5 drop-shadow-xl">
+      La Vera Pizza <span class="text-tomato-400">Artigianale</span><br />
+      a <span class="font-script text-5xl sm:text-6xl md:text-7xl text-cream-100">Taranto</span>
+    </h1>
+
+    <p class="max-w-2xl mx-auto text-base sm:text-lg md:text-xl font-light text-cream-100 mb-8 leading-relaxed">
+      Impasti ad <strong class="font-semibold">alta digeribilità</strong>, ingredienti selezionati e la passione di una gestione tutta al femminile. La pizza come l'hai sempre sognata.
+    </p>
+
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mb-8">
+      <a href="https://wa.me/393511565831?text=Ciao!%20Vorrei%20ordinare%20per%20asporto/domicilio." target="_blank" rel="noopener" class="cta-primary text-white font-semibold py-4 px-8 rounded-full shadow-xl text-sm md:text-base flex items-center gap-3 w-full sm:w-auto justify-center">
+        <i class="fa-solid fa-motorcycle"></i>
+        Ordina Asporto / Domicilio
+      </a>
+      <a href="#menu" class="bg-white/10 backdrop-blur-sm border-2 border-white text-white font-semibold py-4 px-8 rounded-full hover:bg-white hover:text-wood-700 transition text-sm md:text-base flex items-center gap-3 w-full sm:w-auto justify-center">
+        <i class="fa-solid fa-utensils"></i>
+        Sfoglia il Menù
+      </a>
+    </div>
+
+    <div class="inline-flex items-center gap-2 md:gap-4 bg-black/40 backdrop-blur-md text-white text-xs md:text-sm px-5 py-3 rounded-full border border-white/20 shadow-lg flex-wrap justify-center">
+      <div class="flex items-center gap-1.5">
+        <i class="fa-solid fa-star text-yellow-400"></i>
+        <span class="font-bold">4.2/5</span>
+        <span class="text-cream-100 text-xs">su Google</span>
+      </div>
+      <span class="w-1 h-1 bg-cream-100 rounded-full hidden md:block"></span>
+      <span class="text-cream-100">Oltre <strong class="text-white">140 recensioni</strong></span>
+      <span class="w-1 h-1 bg-cream-100 rounded-full hidden md:block"></span>
+      <span class="text-cream-100">Fascia <strong class="text-white">10-20€</strong></span>
+    </div>
+  </div>
+
+  <div class="absolute bottom-6 left-1/2 -translate-x-1/2 text-white/70 animate-bounce">
+    <i class="fa-solid fa-chevron-down"></i>
+  </div>
+</section>
+
+<!-- TRUST BADGES -->
+<section class="bg-white py-10 md:py-14 border-b border-cream-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+      <div class="text-center group">
+        <div class="w-14 h-14 md:w-16 md:h-16 mx-auto rounded-full bg-tomato-50 flex items-center justify-center text-tomato-500 text-2xl md:text-3xl mb-3 group-hover:scale-110 transition">
+          <i class="fa-solid fa-person-dress"></i>
+        </div>
+        <h3 class="font-display font-bold text-sm md:text-base text-wood-700">Gestione al Femminile</h3>
+        <p class="text-xs text-gray-500 mt-1">Accoglienza & cura</p>
+      </div>
+      <div class="text-center group">
+        <div class="w-14 h-14 md:w-16 md:h-16 mx-auto rounded-full bg-tomato-50 flex items-center justify-center text-tomato-500 text-2xl md:text-3xl mb-3 group-hover:scale-110 transition">
+          <i class="fa-solid fa-clock"></i>
+        </div>
+        <h3 class="font-display font-bold text-sm md:text-base text-wood-700">Lievitazione 48h</h3>
+        <p class="text-xs text-gray-500 mt-1">Alta digeribilità</p>
+      </div>
+      <div class="text-center group">
+        <div class="w-14 h-14 md:w-16 md:h-16 mx-auto rounded-full bg-tomato-50 flex items-center justify-center text-tomato-500 text-2xl md:text-3xl mb-3 group-hover:scale-110 transition">
+          <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+        <h3 class="font-display font-bold text-sm md:text-base text-wood-700">Asporto & Domicilio</h3>
+        <p class="text-xs text-gray-500 mt-1">Ordini veloci</p>
+      </div>
+      <div class="text-center group">
+        <div class="w-14 h-14 md:w-16 md:h-16 mx-auto rounded-full bg-tomato-50 flex items-center justify-center text-tomato-500 text-2xl md:text-3xl mb-3 group-hover:scale-110 transition">
+          <i class="fa-solid fa-leaf"></i>
+        </div>
+        <h3 class="font-display font-bold text-sm md:text-base text-wood-700">Ingredienti Selezionati</h3>
+        <p class="text-xs text-gray-500 mt-1">Filiera corta</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHI SIAMO -->
+<section id="chi-siamo" class="py-16 md:py-24 bg-cream-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <div class="relative">
+        <div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl">
+          <img src="https://images.unsplash.com/photo-1593504049359-74330189a345?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Pizza margherita appena sfornata" class="w-full h-full object-cover" />
+        </div>
+        <div class="absolute -bottom-6 -right-4 md:-right-6 bg-tomato-500 text-white p-5 md:p-6 rounded-2xl shadow-2xl max-w-[200px]">
+          <div class="text-3xl md:text-4xl font-script mb-1">dal 2019</div>
+          <div class="text-xs uppercase tracking-wider">Passione artigiana</div>
+        </div>
+      </div>
+
+      <div>
+        <span class="inline-block text-tomato-500 font-semibold text-sm uppercase tracking-widest mb-3">Chi Siamo</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl md:text-5xl text-wood-700 leading-tight mb-6">
+          Cuore, mani e <span class="text-tomato-500">passione</span> in ogni pizza.
+        </h2>
+        <p class="text-base md:text-lg text-gray-700 leading-relaxed mb-5">
+          Pizzeria Margherita nasce nel cuore di Taranto, tra Rione Italia e Montegranaro, da un'idea semplice: fare una pizza che si ricorda. Un'attività <strong>guidata e gestita interamente da donne</strong>, dove ogni dettaglio — dall'accoglienza alla scelta della farina — racconta attenzione e dedizione.
+        </p>
+        <p class="text-base md:text-lg text-gray-700 leading-relaxed mb-8">
+          Lavoriamo <strong>impasti a lunga lievitazione di 48 ore</strong>, con farine macinate a pietra e lievito madre. Il nostro pomodoro arriva da aziende locali, la mozzarella è selezionata, il basilico è fresco ogni giorno. Perché crediamo che una buona pizza non si costruisca con scorciatoie: si cucina con il tempo, con l'ascolto, con il cuore.
+        </p>
+
+        <div class="grid grid-cols-2 gap-4">
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-full bg-tomato-500 text-white flex items-center justify-center flex-shrink-0">
+              <i class="fa-solid fa-wheat-awn"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-wood-700 text-sm">Farine macinate a pietra</h4>
+              <p class="text-xs text-gray-500">Selezione italiana</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-full bg-tomato-500 text-white flex items-center justify-center flex-shrink-0">
+              <i class="fa-solid fa-fire"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-wood-700 text-sm">Forno a legna tradizionale</h4>
+              <p class="text-xs text-gray-500">Cottura a regola d'arte</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-full bg-tomato-500 text-white flex items-center justify-center flex-shrink-0">
+              <i class="fa-solid fa-seedling"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-wood-700 text-sm">Opzioni vegetariane</h4>
+              <p class="text-xs text-gray-500">Menù inclusivo</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-full bg-tomato-500 text-white flex items-center justify-center flex-shrink-0">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-wood-700 text-sm">Gestione femminile</h4>
+              <p class="text-xs text-gray-500">Accoglienza autentica</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="py-16 md:py-24 bg-cream-100">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12 md:mb-16">
+      <span class="inline-block text-tomato-500 font-semibold text-sm uppercase tracking-widest mb-3">Il Nostro Menù</span>
+      <h2 class="font-display font-extrabold text-3xl sm:text-4xl md:text-5xl text-wood-700 leading-tight mb-4">
+        Scegli la tua <span class="text-tomato-500">preferita</span>
+      </h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">Pizze preparate al momento con impasto 48h, pomodoro San Marzano DOP, mozzarella fior di latte e olio EVO pugliese.</p>
+    </div>
+
+    <div class="mb-12">
+      <h3 class="font-display font-bold text-2xl md:text-3xl text-wood-700 mb-6 flex items-center gap-3">
+        <span class="w-10 h-10 rounded-full bg-tomato-500 text-white flex items-center justify-center text-sm">
+          <i class="fa-solid fa-pizza-slice"></i>
+        </span>
+        Le Classiche
+      </h3>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="menu-card bg-white rounded-2xl p-5 shadow-md border border-cream-200">
+          <div class="flex justify-between items-start mb-2">
+            <h4 class="font-display font-bold text-lg text-wood-700">Margherita</h4>
+            <span class="font-bold text-tomato-500 text-lg">€ 6,50</span>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">Pomodoro San Marzano DOP, fior di latte, basilico fresco, olio EVO.</p>
+        </div>
+        <div class="menu-card bg-white rounded-2xl p-5 shadow-md border border-cream-200">
+          <div class="flex justify-between items-start mb-2">
+            <h4 class="font-display font-bold text-lg text-wood-700">Marinara</h4>
+            <span class="font-bold text-tomato-500 text-lg">€ 5,50</span>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">Pomodoro, aglio, origano, olio EVO. La più semplice, la più vera.</p>
+        </div>
+        <div class="menu-card bg-white rounded-2xl p-5 shadow-md border border-cream-200">
+          <div class="flex justify-between items-start mb-2">
+            <h4 class="font-display font-bold text-lg text-wood-700">Napoli</h4>
+            <span class="font-bold text-tomato-500 text-lg">€ 7,00</span>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">Pomodoro, mozzarella, acciughe del Cantabrico, capperi di Salina, origano.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mb-12">
+      <h3 class="font-display font-bold text-2xl md:text-3xl text-wood-700 mb-6 flex items-center gap-3">
+        <span class="w-10 h-10 rounded-full bg-tomato-500 text-white flex items-center justify-center text-sm">
+          <i class="fa-solid fa-star"></i>
+        </span>
+        Le Speciali della Casa
+      </h3>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="menu-card bg-white rounded-2xl p-5 shadow-md border border-cream-200">
+          <div class="flex justify-between items-start mb-2">
+            <h4 class="font-display font-bold text-lg text-wood-700">Tarantina</h4>
+            <span class="font-bold text-tomato-500 text-lg">€ 9,00</span>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">Cozze tarantine, pomodorino, aglio, prezzemolo, olio EVO pugliese.</p>
+        </div>
+        <div class="menu-card bg-white rounded-2xl p-5 shadow-md border border-cream-200">
+          <div class="flex justify-between items-start mb-2">
+            <h4 class="font-display font-bold text-lg text-wood-700">Montegranaro</h4>
+            <span class="font-bold text-tomato-500 text-lg">€ 10,00</span>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">Cime di rapa stufate, salsiccia lucanica, provola affumicata, olio al peperoncino.</p>
+        </div>
+        <div class="menu-card bg-white rounded-2xl p-5 shadow-md border border-cream-200">
+          <div class="flex justify-between items-start mb-2">
+            <h4 class="font-display font-bold text-lg text-wood-700">Tricolore</h4>
+            <span class="font-bold text-tomato-500 text-lg">€ 11,00</span>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">Bresaola della Valtellina, rucola selvatica, scaglie di grana, olio EVO a crudo.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mb-12">
+      <h3 class="font-display font-bold text-2xl md:text-3xl text-wood-700 mb-6 flex items-center gap-3">
+        <span class="w-10 h-10 rounded-full bg-tomato-500 text-white flex items-center justify-center text-sm">
+          <i class="fa-solid fa-leaf"></i>
+        </span>
+        Pizze Vegetariane
+      </h3>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="menu-card bg-white rounded-2xl p-5 shadow-md border border-cream-200">
+          <div class="flex justify-between items-start mb-2">
+            <h4 class="font-display font-bold text-lg text-wood-700">Ortolana</h4>
+            <span class="font-bold text-tomato-500 text-lg">€ 9,00</span>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">Zucchine, melanzane, peperoni grigliati, pomodorini, fior di latte.</p>
+        </div>
+        <div class="menu-card bg-white rounded-2xl p-5 shadow-md border border-cream-200">
+          <div class="flex justify-between items-start mb-2">
+            <h4 class="font-display font-bold text-lg text-wood-700">Contadina</h4>
+            <span class="font-bold text-tomato-500 text-lg">€ 9,50</span>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">Zucca arrosto, patate, rosmarino, provola, olio al tartufo.</p>
+        </div>
+        <div class="menu-card bg-white rounded-2xl p-5 shadow-md border border-cream-200">
+          <div class="flex justify-between items-start mb-2">
+            <h4 class="font-display font-bold text-lg text-wood-700">Mediterranea <span class="text-xs bg-green-100 text-green-700 px-2 py-0.5 rounded-full ml-2">Vegana</span></h4>
+            <span class="font-bold text-tomato-500 text-lg">€ 9,00</span>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed">Pomodoro, melanzane a funghetto, pomodorini secchi, olive taggiasche, basilico.</p>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <h3 class="font-display font-bold text-2xl md:text-3xl text-wood-700 mb-6 flex items-center gap-3">
+        <span class="w-10 h-10 rounded-full bg-tomato-500 text-white flex items-center justify-center text-sm">
+          <i class="fa-solid fa-glass-water"></i>
+        </span>
+        Fritti & Bevande
+      </h3>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="menu-card bg-white rounded-2xl p-5 shadow-md border border-cream-200">
+          <div class="flex justify-between items-start mb-2">
+            <h4 class="font-display font-bold text-lg text-wood-700">Crocchè</h4>
+            <span class="font-bold text-tomato-500 text-lg">€ 3,00</span>
+          </div>
+          <p class="text-sm text-gray-600">Panzerotto fritto ripieno di patate e mozzarella.</p>
+        </div>
+        <div class="menu-card bg-white rounded-2xl p-5 shadow-md border border-cream-200">
+          <div class="flex justify-between items-start mb-2">
+            <h4 class="font-display font-bold text-lg text-wood-700">Frittatina</h4>
+            <span class="font-bold text-tomato-500 text-lg">€ 3,50</span>
+          </div>
+          <p class="text-sm text-gray-600">Pasta, besciamella, piselli e prosciutto cotto.</p>
+        </div>
+        <div class="menu-card bg-white rounded-2xl p-5 shadow-md border border-cream-200">
+          <div class="flex justify-between items-start mb-2">
+            <h4 class="font-display font-bold text-lg text-wood-700">Birra Artigianale</h4>
+            <span class="font-bold text-tomato-500 text-lg">€ 5,00</span>
+          </div>
+          <p class="text-sm text-gray-600">Selezione birrificio pugliese (33cl).</p>
+        </div>
+        <div class="menu-card bg-white rounded-2xl p-5 shadow-md border border-cream-200">
+          <div class="flex justify-between items-start mb-2">
+            <h4 class="font-display font-bold text-lg text-wood-700">Bibita / Acqua</h4>
+            <span class="font-bold text-tomato-500 text-lg">€ 2,50</span>
+          </div>
+          <p class="text-sm text-gray-600">Lattina 33cl o bottiglia 50cl.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-10">
+      <a href="https://wa.me/393511565831?text=Ciao,%20vorrei%20ricevere%20il%20menù%20completo%20per%20ordinare." target="_blank" rel="noopener" class="cta-primary text-white font-semibold py-3 px-8 rounded-full shadow-lg inline-flex items-center gap-2">
+        <i class="fa-brands fa-whatsapp text-lg"></i>
+        Richiedi il menù completo su WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- COME ORDINARE -->
+<section id="asporto" class="py-16 md:py-24 bg-wood-700 text-white relative overflow-hidden">
+  <div class="absolute inset-0 opacity-10">
+    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a47a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=60" alt="" class="w-full h-full object-cover" />
+  </div>
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12 md:mb-16">
+      <span class="inline-block text-tomato-400 font-semibold text-sm uppercase tracking-widest mb-3">Come Ordinare</span>
+      <h2 class="font-display font-extrabold text-3xl sm:text-4xl md:text-5xl leading-tight mb-4">
+        Asporto e consegna in <span class="text-tomato-400">3 passi</span>
+      </h2>
+      <p class="text-cream-100 max-w-2xl mx-auto">Ordinare è semplicissimo. Scegli le tue pizze preferite e ricevile calde direttamente a casa o ritirale in pizzeria.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6 md:gap-8 relative">
+      <div class="hidden md:block absolute top-12 left-[16%] right-[16%] h-0.5 bg-tomato-400/30"></div>
+
+      <div class="relative bg-wood-600/60 backdrop-blur-sm rounded-3xl p-8 border border-wood-500/50 text-center">
+        <div class="w-20 h-20 mx-auto mb-5 rounded-full bg-tomato-500 flex items-center justify-center text-white text-3xl shadow-xl relative z-10">
+          <i class="fa-solid fa-1"></i>
+        </div>
+        <h3 class="font-display font-bold text-xl mb-2">Scegli le pizze</h3>
+        <p class="text-cream-100 text-sm">Sfoglia il nostro menù e decidi le tue preferite. Tante opzioni, anche vegetariane e vegane.</p>
+      </div>
+
+      <div class="relative bg-wood-600/60 backdrop-blur-sm rounded-3xl p-8 border border-wood-500/50 text-center">
+        <div class="w-20 h-20 mx-auto mb-5 rounded-full bg-tomato-500 flex items-center justify-center text-white text-3xl shadow-xl relative z-10">
+          <i class="fa-solid fa-2"></i>
+        </div>
+        <h3 class="font-display font-bold text-xl mb-2">Ordina su WhatsApp o chiamaci</h3>
+        <p class="text-cream-100 text-sm">Invia l'ordine al <strong>+39 351 156 5831</strong> via chat o chiamaci direttamente: risposta immediata.</p>
+      </div>
+
+      <div class="relative bg-wood-600/60 backdrop-blur-sm rounded-3xl p-8 border border-wood-500/50 text-center">
+        <div class="w-20 h-20 mx-auto mb-5 rounded-full bg-tomato-500 flex items-center justify-center text-white text-3xl shadow-xl relative z-10">
+          <i class="fa-solid fa-3"></i>
+        </div>
+        <h3 class="font-display font-bold text-xl mb-2">Ritira o ricevi a casa</h3>
+        <p class="text-cream-100 text-sm">Consegna a domicilio nella zona di Taranto o ritiro in pizzeria. Sempre calda e fragrante.</p>
+      </div>
+    </div>
+
+    <div class="text-center mt-12">
+      <a href="https://wa.me/393511565831?text=Ciao!%20Vorrei%20ordinare%20per%20asporto." target="_blank" rel="noopener" class="cta-whatsapp text-white font-semibold py-4 px-10 rounded-full shadow-xl inline-flex items-center gap-3">
+        <i class="fa-brands fa-whatsapp text-xl"></i>
+        Ordina ora su WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- RECENSIONI -->
+<section class="py-16 md:py-24 bg-cream-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+      <span class="inline-block text-tomato-500 font-semibold text-sm uppercase tracking-widest mb-3">Recensioni Google</span>
+      <h2 class="font-display font-extrabold text-3xl sm:text-4xl md:text-5xl text-wood-700 leading-tight mb-4">
+        Cosa dicono i <span class="text-tomato-500">nostri clienti</span>
+      </h2>
+      <div class="inline-flex items-center gap-2 bg-yellow-50 text-wood-700 px-5 py-2 rounded-full border border-yellow-200">
+        <i class="fa-solid fa-star text-yellow-500"></i>
+        <span class="font-bold">4.2 / 5</span>
+        <span class="text-sm text-gray-600">basato su oltre 140 recensioni</span>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl p-6 shadow-md border border-cream-200 hover:shadow-xl transition">
+        <div class="flex text-yellow-400 mb-3">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <p class="text-gray-700 leading-relaxed mb-5 italic">
+          "Pizza davvero leggera, lievitata alla perfezione. La Margherita è una delle migliori che abbia mai mangiato a Taranto. Staff gentilissimo e ambiente accogliente, si vede che c'è una cura tutta femminile in ogni dettaglio. Torneremo!"
+        </p>
+        <div class="flex items-center gap-3 pt-4 border-t border-cream-200">
+          <div class="w-10 h-10 rounded-full bg-tomato-500 text-white flex items-center justify-center font-bold">G</div>
+          <div>
+            <div class="font-bold text-wood-700 text-sm">Giulia R.</div>
+            <div class="text-xs text-gray-500 flex items-center gap-1">
+              <i class="fa-brands fa-google text-blue-500"></i>
+              Google · 2 settimane fa
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 shadow-md border border-cream-200 hover:shadow-xl transition">
+        <div class="flex text-yellow-400 mb-3">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <p class="text-gray-700 leading-relaxed mb-5 italic">
+          "Ordinata per asporto un venerdì sera, pizza calda e fragrante anche dopo 20 minuti di attesa. Ingredienti di qualità, prezzo onestissimo. La Montegranaro con cime di rapa e salsiccia è fantastica. Consigliatissima!"
+        </p>
+        <div class="flex items-center gap-3 pt-4 border-t border-cream-200">
+          <div class="w-10 h-10 rounded-full bg-tomato-500 text-white flex items-center justify-center font-bold">M</div>
+          <div>
+            <div class="font-bold text-wood-700 text-sm">Marco D.</div>
+            <div class="text-xs text-gray-500 flex items-center gap-1">
+              <i class="fa-brands fa-google text-blue-500"></i>
+              Google · 1 mese fa
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 shadow-md border border-cream-200 hover:shadow-xl transition">
+        <div class="flex text-yellow-400 mb-3">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-regular fa-star text-gray-300"></i>
+        </div>
+        <p class="text-gray-700 leading-relaxed mb-5 italic">
+          "Punto di riferimento per la pizza artigianale a Taranto. Ragazze competenti e sempre disponibili, rispondono subito al messaggio WhatsApp. L'impasto è davvero digeribile, si sente la lievitazione lunga. Prezzi giusti per la qualità."
+        </p>
+        <div class="flex items-center gap-3 pt-4 border-t border-cream-200">
+          <div class="w-10 h-10 rounded-full bg-tomato-500 text-white flex items-center justify-center font-bold">S</div>
+          <div>
+            <div class="font-bold text-wood-700 text-sm">Sara L.</div>
+            <div class="text-xs text-gray-500 flex items-center gap-1">
+              <i class="fa-brands fa-google text-blue-500"></i>
+              Google · 2 mesi fa
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATTI & MAPPA -->
+<section id="contatti" class="py-16 md:py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12 md:mb-16">
+      <span class="inline-block text-tomato-500 font-semibold text-sm uppercase tracking-widest mb-3">Contatti & Orari</span>
+      <h2 class="font-display font-extrabold text-3xl sm:text-4xl md:text-5xl text-wood-700 leading-tight mb-4">
+        Vieni a <span class="text-tomato-500">trovarci</span>
+      </h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">Siamo a due passi da Rione Italia e Montegranaro. Passa per un asporto al volo oppure prenota il tuo tavolo.</p>
+    </div>
+
+    <div class="grid lg:grid-cols-5 gap-8">
+      <div class="lg:col-span-3 space-y-6">
+        <div class="bg-cream-50 rounded-2xl p-6 md:p-8 border border-cream-200">
+          <div class="grid sm:grid-cols-3 gap-6">
+            <div class="flex items-start gap-3">
+              <div class="w-11 h-11 rounded-full bg-tomato-500 text-white flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-wood-700 text-sm mb-1">Indirizzo</h4>
+                <p class="text-sm text-gray-700 leading-tight">Via Taranto<br />Area F773+RH<br />74121 Taranto (TA)</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-11 h-11 rounded-full bg-tomato-500 text-white flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-wood-700 text-sm mb-1">Telefono / WhatsApp</h4>
+                <a href="tel:+393511565831" class="text-sm text-tomato-500 font-semibold hover:underline block">+39 351 156 5831</a>
+                <p class="text-xs text-gray-500 mt-1">Rispondiamo sempre</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-11 h-11 rounded-full bg-tomato-500 text-white flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-wood-700 text-sm mb-1">Orari</h4>
+                <p class="text-sm text-gray-700 leading-tight">Mar - Dom: <strong>18:00 - 23:30</strong></p>
+                <p class="text-xs text-tomato-500 font-semibold mt-1">Lunedì: Chiuso</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-wood-700 text-white rounded-2xl p-6 md:p-8 shadow-xl">
+          <h3 class="font-display font-bold text-2xl mb-2">Prenota un tavolo o richiedi info</h3>
+          <p class="text-cream-100 text-sm mb-6">Compila il modulo e ti ricontatteremo appena possibile.</p>
+
+          <form name="ordini-margherita" method="POST" data-netlify="true" netlify netlify-honeypot="bot-field" class="space-y-4">
+            <input type="hidden" name="form-name" value="ordini-margherita" />
+            <p class="hidden">
+              <label>Don't fill this out if you're human: <input name="bot-field" /></label>
+            </p>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="nome" class="block text-xs uppercase tracking-wider text-cream-100 mb-1.5 font-semibold">Nome *</label>
+                <input type="text" id="nome" name="nome" required class="w-full px-4 py-3 rounded-lg bg-wood-600 border border-wood-500 text-white placeholder-wood-400 focus:outline-none focus:ring-2 focus:ring-tomato-400 focus:border-tomato-400" placeholder="Il tuo nome" />
+              </div>
+              <div>
+                <label for="telefono" class="block text-xs uppercase tracking-wider text-cream-100 mb-1.5 font-semibold">Telefono *</label>
+                <input type="tel" id="telefono" name="telefono" required class="w-full px-4 py-3 rounded-lg bg-wood-600 border border-wood-500 text-white placeholder-wood-400 focus:outline-none focus:ring-2 focus:ring-tomato-400 focus:border-tomato-400" placeholder="333 123 4567" />
+              </div>
+            </div>
+
+            <div>
+              <label for="tipo" class="block text-xs uppercase tracking-wider text-cream-100 mb-1.5 font-semibold">Tipo di richiesta *</label>
+              <select id="tipo" name="tipo" required class="w-full px-4 py-3 rounded-lg bg-wood-600 border border-wood-500 text-white focus:outline-none focus:ring-2 focus:ring-tomato-400">
+                <option value="">Seleziona un'opzione</option>
+                <option value="prenotazione-tavolo">Prenotazione tavolo</option>
+                <option value="ordine-asporto">Ordine asporto</option>
+                <option value="consegna-domicilio">Consegna a domicilio</option>
+                <option value="informazioni">Richiesta informazioni</option>
+                <option value="eventi-privati">Eventi privati / catering</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="messaggio" class="block text-xs uppercase tracking-wider text-cream-100 mb-1.5 font-semibold">Messaggio</label>
+              <textarea id="messaggio" name="messaggio" rows="4" class="w-full px-4 py-3 rounded-lg bg-wood-600 border border-wood-500 text-white placeholder-wood-400 focus:outline-none focus:ring-2 focus:ring-tomato-400 focus:border-tomato-400 resize-none" placeholder="Data, ora, numero di persone o dettagli dell'ordine..."></textarea>
+            </div>
+
+            <button type="submit" class="w-full cta-primary text-white font-semibold py-3.5 rounded-lg shadow-lg flex items-center justify-center gap-2">
+              <i class="fa-solid fa-paper-plane"></i>
+              Invia la richiesta
+            </button>
+
+            <p class="text-xs text-cream-100/80 text-center">
+              <i class="fa-solid fa-shield-halved"></i>
+              I tuoi dati sono al sicuro. Rispettiamo la tua privacy.
+            </p>
+          </form>
+        </div>
+      </div>
+
+      <div class="lg:col-span-2">
+        <div class="bg-cream-50 rounded-2xl p-4 border border-cream-200 h-full min-h-[400px] lg:min-h-0">
+          <div class="aspect-square lg:aspect-[4/5] rounded-xl overflow-hidden shadow-md">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3041.3!2d17.23!3d40.47!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sF773%2BRH+Taranto!5e0!3m2!1sit!2sit!4v1700000000000"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Mappa Pizzeria Margherita Taranto">
+            </iframe>
+          </div>
+          <div class="mt-4 text-center">
+            <a href="https://www.google.com/maps/search/?api=1&query=F773%2BRH+Taranto" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-tomato-500 font-semibold text-sm hover:underline">
+              <i class="fa-solid fa-diamond-turn-right"></i>
+              Apri in Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA BANNER -->
+<section class="bg-tomato-500 text-white py-12 md:py-16">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="font-display font-extrabold text-3xl sm:text-4xl md:text-5xl mb-4 leading-tight">
+      Stasera vuoi la pizza<br />
+      <span class="font-script text-4xl sm:text-5xl md:text-6xl">che meriti?</span>
+    </h2>
+    <p class="text-cream-100 text-lg mb-8 max-w-2xl mx-auto">Ordina ora su WhatsApp e ricevi la tua pizza calda, fragrante e digeribile direttamente a casa.</p>
+    <a href="https://wa.me/393511565831?text=Ciao!%20Vorrei%20ordinare%20una%20pizza%20per%20stasera." target="_blank" rel="noopener" class="inline-flex items-center gap-3 bg-white text-tomato-500 font-bold py-4 px-10 rounded-full shadow-xl hover:shadow-2xl hover:scale-105 transition">
+      <i class="fa-brands fa-whatsapp text-2xl text-green-500"></i>
+      Ordina ora su WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-wood-700 text-cream-100 pt-14 pb-8">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid md:grid-cols-4 gap-10 mb-10">
+      <div class="md:col-span-2">
+        <div class="flex items-center gap-2 mb-4">
+          <div class="w-10 h-10 rounded-full bg-tomato-500 flex items-center justify-center text-white">
+            <i class="fa-solid fa-pizza-slice text-lg"></i>
+          </div>
+          <div>
+            <div class="font-display font-extrabold text-white text-xl">Pizzeria Margherita</div>
+            <div class="text-xs uppercase tracking-widest text-tomato-400">Taranto · Artigianale</div>
+          </div>
+        </div>
+        <p class="text-sm text-cream-200 leading-relaxed max-w-md">
+          La vera pizza artigianale a Taranto. Impasti ad alta digeribilità a lievitazione 48 ore, ingredienti selezionati e una gestione tutta al femminile, per un'accoglienza che sa di casa.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="font-display font-bold text-white mb-4">Navigazione</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#chi-siamo" class="hover:text-tomato-400 transition">Chi Siamo</a></li>
+          <li><a href="#menu" class="hover:text-tomato-400 transition">Menù</a></li>
+          <li><a href="#asporto" class="hover:text-tomato-400 transition">Asporto & Domicilio</a></li>
+          <li><a href="#contatti" class="hover:text-tomato-400 transition">Contatti & Orari</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-display font-bold text-white mb-4">Seguici</h4>
+        <div class="flex gap-3 mb-5">
+          <a href="#" aria-label="Instagram" class="w-10 h-10 rounded-full bg-wood-600 hover:bg-tomato-500 flex items-center justify-center text-white transition">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="#" aria-label="Facebook" class="w-10 h-10 rounded-full bg-wood-600 hover:bg-tomato-500 flex items-center justify-center text-white transition">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="https://wa.me/393511565831" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-10 h-10 rounded-full bg-wood-600 hover:bg-green-500 flex items-center justify-center text-white transition">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <a href="#" aria-label="Tripadvisor" class="w-10 h-10 rounded-full bg-wood-600 hover:bg-tomato-500 flex items-center justify-center text-white transition">
+            <i class="fa-brands fa-tripadvisor"></i>
+          </a>
+        </div>
+        <a href="tel:+393511565831" class="inline-flex items-center gap-2 text-sm text-tomato-400 hover:text-tomato-300">
+          <i class="fa-solid fa-phone"></i>
+          +39 351 156 5831
+        </a>
+      </div>
+    </div>
+
+    <div class="border-t border-wood-600 pt-6 flex flex-col md:flex-row justify-between items-center gap-3 text-xs text-cream-200/80">
+      <p>© 2026 Pizzeria Margherita S.r.l. · P.IVA 03123450730 · Tutti i diritti riservati.</p>
+      <div class="flex gap-5">
+        <a href="#" class="hover:text-tomato-400">Privacy Policy</a>
+        <a href="#" class="hover:text-tomato-400">Cookie Policy</a>
+        <a href="#" class="hover:text-tomato-400">Termini</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<a href="https://wa.me/393511565831?text=Ciao!%20Vorrei%20ordinare%20una%20pizza." target="_blank" rel="noopener" aria-label="Ordina su WhatsApp" class="floating-wa fixed bottom-5 right-5 md:bottom-8 md:right-8 z-50 w-16 h-16 md:w-[70px] md:h-[70px] rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center shadow-2xl hover:scale-110 transition group">
+  <i class="fa-brands fa-whatsapp text-3xl md:text-4xl"></i>
+  <span class="absolute top-0 right-0 w-4 h-4 bg-tomato-500 rounded-full border-2 border-white animate-pulse-slow"></span>
+  <span class="absolute right-full mr-3 bg-wood-700 text-white text-xs md:text-sm font-semibold px-3 py-2 rounded-lg opacity-0 group-hover:opacity-100 transition whitespace-nowrap shadow-lg pointer-events-none">
+    Ordina su WhatsApp
+  </span>
+</a>
+
+<!-- Custom JS -->
+<script src="./js/main.js"></script>
+
+</body>
+</html>
